@@ -4362,5 +4362,225 @@
  "SAINT DENIS|974": [
   -20.9098,
   55.4446
+ ],
+ "MARIGNY LE CHÂTEL|10": [
+  48.4053,
+  3.7245
+ ],
+ "VILLE SOUS LA FERTE|10": [
+  48.1401,
+  4.792
+ ],
+ "MOUSSEY|10": [
+  48.2161,
+  4.0982
+ ],
+ "ARCIS SUR AUBE|10": [
+  48.5345,
+  4.1449
+ ],
+ "LA VEUVE|51": [
+  49.0316,
+  4.3205
+ ],
+ "MOURMELON LE GRAND|51": [
+  49.1384,
+  4.3646
+ ],
+ "VERTUS|51": [
+  48.8788,
+  4.0025
+ ],
+ "CHÂLONS EN CHAMPAGNE|51": [
+  48.9553,
+  4.3683
+ ],
+ "BETHENY|51": [
+  49.2821,
+  4.0499
+ ],
+ "SOMME SUIPPE|51": [
+  49.1179,
+  4.5784
+ ],
+ "GIFFAUMONT CHAMPAUBERT|51": [
+  48.5526,
+  4.7543
+ ],
+ "ECLARON BRAUCOURT SAINTE LIVIERE|52": [
+  48.5784,
+  4.8683
+ ],
+ "MONT L'ETROIT|54": [
+  48.4981,
+  5.7853
+ ],
+ "ESSEY LES NANCY|54": [
+  48.7073,
+  6.2323
+ ],
+ "PONT SAINT VINCENT|54": [
+  48.6066,
+  6.0961
+ ],
+ "CONS LA GRANDVILLE 54870|54": [
+  49.484,
+  5.7024
+ ],
+ "DOMMARTIN LES TOUL|54": [
+  48.6677,
+  5.9142
+ ],
+ "PAGNEY DERRIERE BARINE|54": [
+  48.6955,
+  5.8467
+ ],
+ "ETRAYE|55": [
+  49.3335,
+  5.372
+ ],
+ "BREUX|55": [
+  49.5883,
+  5.3926
+ ],
+ "GORZE|57": [
+  49.0529,
+  6.0026
+ ],
+ "ABRESCHVILLER (LETTENBACH)|57": [
+  48.6304,
+  7.114
+ ],
+ "ANCY DORNOT|57": [
+  49.0559,
+  6.059
+ ],
+ "ASPACH LE HAUT|68": [
+  47.7608,
+  7.149
+ ],
+ "THANN|68": [
+  47.8068,
+  7.1006
+ ],
+ "NEUF-BRISACH|68": [
+  48.0174,
+  7.5276
+ ],
+ "CHARNY|77": [
+  48.9716,
+  2.7601
+ ],
+ "77290 MITRY MORY|77": [
+  48.9632,
+  2.6044
+ ],
+ "AMSD FONTAINEBLEAU|77": [
+  48.4078,
+  2.7028
+ ],
+ "NANGIS|77": [
+  48.5609,
+  3.0191
+ ],
+ "CHAMPS SUR MARNE|77": [
+  48.8514,
+  2.594
+ ],
+ "MILLEMONT|78": [
+  48.8063,
+  1.7442
+ ],
+ "MONTIGNY LE BRETONNEUX|78": [
+  48.7796,
+  2.033
+ ],
+ "BUC|78": [
+  48.7728,
+  2.1188
+ ],
+ "ÉLANCOURT|78": [
+  48.7786,
+  1.9598
+ ],
+ "ROCHEFORT EN YVELINES|78": [
+  48.591,
+  1.9907
+ ],
+ "SAINT DIE DES VOSGES|88": [
+  48.2947,
+  6.941
+ ],
+ "CLEURIE|88": [
+  48.0486,
+  6.6806
+ ],
+ "BOISSY LA RIVIÈRE|91": [
+  48.3736,
+  2.1641
+ ],
+ "SAINT VRAIN|91": [
+  48.5348,
+  2.3223
+ ],
+ "BRETIGNY SUR ORGE|91": [
+  48.6036,
+  2.2963
+ ],
+ "DOURDAN|91": [
+  48.5358,
+  2.0122
+ ],
+ "SAULX LES CHARTREUX|91": [
+  48.6872,
+  2.2668
+ ],
+ "CLICHY LA GARENNE|92": [
+  48.9357,
+  2.3246
+ ],
+ "SAINT-MAUR-DES-FOSSES|94": [
+  48.7999,
+  2.4918
+ ],
+ "CHENNEVIERES|94": [
+  48.7949,
+  2.5415
+ ],
+ "MONTMORENCY|95": [
+  48.9894,
+  2.322
+ ],
+ "GUIRY EN VEXIN|95": [
+  49.1074,
+  1.8502
+ ],
+ "ECOUEN|95": [
+  49.0244,
+  2.3746
+ ],
+ "CHENNEVIÈRES SUR MARNE|95": [
+  49.0451,
+  2.5531
+ ],
+ "OSNY|95": [
+  49.0629,
+  2.0641
+ ],
+ "CHENNEVIERES|95": [
+  49.0451,
+  2.5531
+ ],
+ "MONTIGNY LES CORMEILLES|95": [
+  48.9933,
+  2.1938
+ ],
+ "CHENNEVIERES SUR MARNE|95": [
+  49.0451,
+  2.5531
+ ],
+ "PLAINES DES CAFRES|974": [
+  -21.1412,
+  55.6271
  ]
 }
